@@ -2,12 +2,12 @@
 <testng-results skipped="0" failed="0" ignored="0" total="2" passed="2">
   <reporter-output>
   </reporter-output>
-  <suite name="Parallel suite" duration-ms="16894" started-at="2026-04-29T18:47:25 IST" finished-at="2026-04-29T18:47:42 IST">
+  <suite name="Parallel suite" duration-ms="20992" started-at="2026-04-29T19:27:43 IST" finished-at="2026-04-29T19:28:04 IST">
     <groups>
     </groups>
-    <test name="Chrome test" duration-ms="15691" started-at="2026-04-29T18:47:25 IST" finished-at="2026-04-29T18:47:41 IST">
+    <test name="Chrome test" duration-ms="9940" started-at="2026-04-29T19:27:43 IST" finished-at="2026-04-29T19:27:53 IST">
       <class name="tests.SampleTest">
-        <test-method status="PASS" signature="setUp(java.lang.String)[pri:0, instance:tests.SampleTest@3108bc]" name="setUp" is-config="true" duration-ms="3302" started-at="2026-04-29T18:47:25 IST" finished-at="2026-04-29T18:47:29 IST">
+        <test-method status="PASS" signature="setUp(java.lang.String)[pri:0, instance:tests.SampleTest@3108bc]" name="setUp" is-config="true" duration-ms="2918" started-at="2026-04-29T19:27:43 IST" finished-at="2026-04-29T19:27:46 IST">
           <params>
             <param index="0">
               <value>
@@ -18,19 +18,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method status="PASS" signature="testGoogleTitle()[pri:0, instance:tests.SampleTest@3108bc]" name="testGoogleTitle" duration-ms="1584" started-at="2026-04-29T18:47:29 IST" finished-at="2026-04-29T18:47:30 IST">
+        <test-method status="PASS" signature="testGoogleTitle()[pri:0, instance:tests.SampleTest@3108bc]" name="testGoogleTitle" duration-ms="2083" started-at="2026-04-29T19:27:46 IST" finished-at="2026-04-29T19:27:48 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGoogleTitle -->
-        <test-method status="PASS" signature="tearDown()[pri:0, instance:tests.SampleTest@3108bc]" name="tearDown" is-config="true" duration-ms="10755" started-at="2026-04-29T18:47:30 IST" finished-at="2026-04-29T18:47:41 IST">
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:tests.SampleTest@3108bc]" name="tearDown" is-config="true" duration-ms="4908" started-at="2026-04-29T19:27:48 IST" finished-at="2026-04-29T19:27:53 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.SampleTest -->
     </test> <!-- Chrome test -->
-    <test name="firefox test" duration-ms="16894" started-at="2026-04-29T18:47:25 IST" finished-at="2026-04-29T18:47:42 IST">
+    <test name="firefox test" duration-ms="20992" started-at="2026-04-29T19:27:43 IST" finished-at="2026-04-29T19:28:04 IST">
       <class name="tests.SampleTest">
-        <test-method status="PASS" signature="setUp(java.lang.String)[pri:0, instance:tests.SampleTest@1ac631b]" name="setUp" is-config="true" duration-ms="11145" started-at="2026-04-29T18:47:25 IST" finished-at="2026-04-29T18:47:37 IST">
+        <test-method status="PASS" signature="setUp(java.lang.String)[pri:0, instance:tests.SampleTest@1ac631b]" name="setUp" is-config="true" duration-ms="10679" started-at="2026-04-29T19:27:43 IST" finished-at="2026-04-29T19:27:54 IST">
           <params>
             <param index="0">
               <value>
@@ -41,11 +41,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method status="PASS" signature="testGoogleTitle()[pri:0, instance:tests.SampleTest@1ac631b]" name="testGoogleTitle" duration-ms="3211" started-at="2026-04-29T18:47:37 IST" finished-at="2026-04-29T18:47:40 IST">
+        <test-method status="PASS" signature="testGoogleTitle()[pri:0, instance:tests.SampleTest@1ac631b]" name="testGoogleTitle" duration-ms="4720" started-at="2026-04-29T19:27:54 IST" finished-at="2026-04-29T19:27:58 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGoogleTitle -->
-        <test-method status="PASS" signature="tearDown()[pri:0, instance:tests.SampleTest@1ac631b]" name="tearDown" is-config="true" duration-ms="2489" started-at="2026-04-29T18:47:40 IST" finished-at="2026-04-29T18:47:42 IST">
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:tests.SampleTest@1ac631b]" name="tearDown" is-config="true" duration-ms="5570" started-at="2026-04-29T19:27:58 IST" finished-at="2026-04-29T19:28:04 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
